@@ -4,7 +4,12 @@
  "repo": "kumoi-no-fumigura/inakake-oohira-sho2",
  "yomi": "ふたたびいなかけおおひらにおくるしょ",
  "category": "歌学書",
- "description": null,
+ "description": {
+  "kind": "歌論書（書簡）",
+  "era": "江戸後期",
+  "author": "村田春海（1746〜1811）",
+  "desc": "本居大平の返書（答村田春海書）を受けて、春海が重ねて答えた書簡。真淵の教えに基づく自説をあらためて述べる。"
+ },
  "editions": [
   {
    "pid": "993380",
